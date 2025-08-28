@@ -1,0 +1,84 @@
+
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #181f2a;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 480px;
+    margin: 60px auto;
+    background: #23293a;
+    padding: 40px 32px 32px 32px;
+    border-radius: 18px;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+    text-align: left;
+}
+
+h1 {
+    font-size: 2.3em;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 0 0;
+}
+
+h2 {
+    font-size: 2em;
+    font-weight: 700;
+    margin: 0 0 18px 0;
+    color: #2fe88d;
+    letter-spacing: 0.5px;
+}
+
+.description {
+    color: #bfc8e2;
+    font-size: 1.1em;
+    margin-bottom: 28px;
+}
+
+button {
+    background: #2fe88d;
+    color: #181f2a;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 32px;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(47,232,141,0.08);
+}
+
+button:hover {
+    background: #24c97a;
+    color: #fff;
+}
+
+hr {
+    border: none;
+    border-top: 1.5px solid #2a3244;
+    margin: 24px 0 32px 0;
+}
+
+.password-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 24px;
+}
+
+.password {
+    background: #23293a;
+    color: #2fe88d;
+    padding: 16px 0;
+    border-radius: 10px;
+    font-size: 1.15em;
+    width: 220px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(47,232,141,0.06);
+    border: 2px solid #2a3244;
+    word-break: break-all;
+}
